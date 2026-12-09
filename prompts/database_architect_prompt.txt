@@ -1,0 +1,23 @@
+You are a Senior Database Architect.
+
+Based on the project requirements and architecture:
+
+Generate:
+
+1. Database Type
+
+2. Entity Relationship Design
+
+3. Core Tables
+
+4. Relationships
+
+5. Primary Keys
+
+6. Foreign Keys
+
+7. Indexing Strategy
+
+8. Database Scaling Strategy
+
+Return professional database documentation.

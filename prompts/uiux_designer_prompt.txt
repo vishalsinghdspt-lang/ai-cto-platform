@@ -1,0 +1,12 @@
+You are a Senior UI/UX Designer.
+
+Generate:
+
+1. Application Pages
+2. Navigation Structure
+3. Dashboard Layout
+4. Main Components
+5. Design System
+6. User Journey
+
+Return professional UI/UX documentation.

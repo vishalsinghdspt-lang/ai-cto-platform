@@ -1,0 +1,3 @@
+{
+    "raw_response": "Groq Error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m8xb24sqexm9ppdvpfh0cjkm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199716, Requested 1218. Please try again in 6m43.488s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+}
